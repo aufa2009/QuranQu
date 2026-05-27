@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=yes, shrink-to-fit=no">
+  <meta name="description" content="Penunjuk arah kiblat live dan real-time. Kompas bergerak mengikuti arah perangkat, pointer kiblat selalu menunjuk ke Ka'bah.">
+  <meta name="theme-color" content="#0f9d6e">
+  <title>Qiblat Finder | Arah Kiblat Real-time ke Ka'bah</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="qiblat.css">
+</head>
+<body>
+  <div class="qibla-container">
+    <div class="live-indicator">
+      <span class="live-dot"></span>
+      <span>LIVE TRACKING</span>
+      <span class="live-badge">KE KA'BAH</span>
+    </div>
+
+    <div class="compass-card">
+      <div class="compass-container">
+        <div class="compass-rose">
+          <div class="direction-label N">U</div>
+          <div class="direction-label NE">TL</div>
+          <div class="direction-label E">T</div>
+          <div class="direction-label SE">TG</div>
+          <div class="direction-label S">S</div>
+          <div class="direction-label SW">BD</div>
+          <div class="direction-label W">B</div>
+          <div class="direction-label NW">BL</div>
+        </div>
+        <div class="compass-outer-ring"></div>
+        <div class="compass-inner-ring"></div>
+        <div class="needle-container" id="needleContainer">
+          <div class="needle">
+            <div class="needle-center"></div>
+          </div>
+        </div>
+        <div class="qibla-pointer" id="qiblaPointer">
+          <div class="pointer-icon">
+            <i class="fas fa-kaaba"></i>
+            <span class="pointer-glow"></span>
+          </div>
+          <div class="pointer-line"></div>
+        </div>
+        <div class="compass-center">
+          <div class="center-dot"></div>
+        </div>
+      </div>
+      
+      <div class="qibla-status">
+        <div class="status-badge" id="statusBadge">
+          <i class="fas fa-sync-alt fa-spin"></i>
+          <span>Mengkalibrasi...</span>
+        </div>
+      </div>
+      
+      <div class="info-panel">
+        <div class="info-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <div class="info-text">
+            <span class="info-label">Lokasi Anda</span>
+            <span class="info-value" id="locationText">Menunggu izin...</span>
+          </div>
+        </div>
+        <div class="info-item">
+          <i class="fas fa-arrow-right"></i>
+          <div class="info-text">
+            <span class="info-label">Arah Kiblat</span>
+            <span class="info-value" id="qiblaDegree">--°</span>
+          </div>
+        </div>
+        <div class="info-item">
+          <i class="fas fa-compass"></i>
+          <div class="info-text">
+            <span class="info-label">Arah Hadap</span>
+            <span class="info-value" id="headingDegree">--°</span>
+          </div>
+        </div>
+        <div class="info-item">
+          <i class="fas fa-chart-line"></i>
+          <div class="info-text">
+            <span class="info-label">Akurasi</span>
+            <span class="info-value" id="accuracyText">Menunggu...</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="realtime-status">
+        <div class="status-row">
+          <div class="status-led" id="gpsLed"></div>
+          <span>GPS Signal</span>
+          <span class="status-value" id="gpsStatus">Mencari...</span>
+        </div>
+        <div class="status-row">
+          <div class="status-led" id="compassLed"></div>
+          <span>Compass</span>
+          <span class="status-value" id="compassStatus">Menunggu...</span>
+        </div>
+        <div class="status-row">
+          <div class="status-led" id="qiblaLed"></div>
+          <span>Qibla Lock</span>
+          <span class="status-value" id="qiblaLockStatus">--</span>
+        </div>
+      </div>
+      
+      <div class="calibration-hint">
+        <i class="fas fa-mobile-alt"></i> Gerakkan perangkat membentuk angka 8 untuk kalibrasi kompas
+      </div>
+    </div>
+  </div>
+
+  <script src="qiblat.js"></script>
+</body>
+</html>

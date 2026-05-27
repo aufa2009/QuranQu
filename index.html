@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=yes, shrink-to-fit=no">
+  <meta name="description" content="Aplikasi Islami: Arah Kiblat & Al-Qur'an Digital">
+  <meta name="theme-color" content="#0f9d6e">
+  <title>Nurul Qiblat | Arah Kiblat & Al-Qur'an</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <!-- Splash Screen -->
+  <div id="splashScreen" class="splash-screen">
+    <div class="splash-content">
+      <div class="splash-icon"><i class="fas fa-kaaba"></i></div>
+      <h2>Nurul Qiblat</h2>
+      <p>Arah Kiblat & Al-Qur'an Digital</p>
+      <div class="splash-spinner"></div>
+    </div>
+  </div>
+
+  <div class="app-container">
+    <!-- Status Bar -->
+    <div class="status-bar">
+      <span id="currentTime">9:41</span>
+      <span><i class="fas fa-signal"></i> <i class="fas fa-battery-full"></i></span>
+    </div>
+
+    <!-- Header -->
+    <div class="app-header">
+      <div class="logo-area">
+        <div class="logo-icon"><i class="fas fa-kaaba"></i></div>
+        <div class="logo-text">
+          <h1>Nurul<span>Qiblat</span></h1>
+          <p>Qibla Finder & Al-Qur'an</p>
+        </div>
+      </div>
+      <div class="theme-toggle" id="themeToggle">
+        <i class="fas fa-moon"></i>
+      </div>
+    </div>
+
+    <!-- Tab Navigation Top -->
+    <div class="top-tabs">
+      <a href="qiblat.html" class="top-tab active" data-tab="qibla" id="qiblaTab">
+        <i class="fas fa-kaaba"></i>
+        <span>Arah Kiblat</span>
+      </a>
+      <a href="quran.html" class="top-tab" data-tab="quran" id="quranTab">
+        <i class="fas fa-quran"></i>
+        <span>Baca Al-Qur'an</span>
+      </a>
+    </div>
+
+    <!-- Welcome Card -->
+    <div class="welcome-card">
+      <h1>Selamat Datang di <span>Nurul Qiblat</span></h1>
+      <p>Temukan arah kiblat dengan akurat atau baca Al-Qur'an digital</p>
+    </div>
+
+    <!-- Frame Container untuk menampilkan konten -->
+    <div class="frame-container">
+      <iframe id="contentFrame" class="content-frame" src="qiblat.html" title="Konten Nurul Qiblat"></iframe>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>

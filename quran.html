@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=yes, maximum-scale=1.0">
+  <meta name="description" content="Baca Al-Qur'an 114 surat lengkap dengan terjemahan Indonesia">
+  <meta name="theme-color" content="#0f9d6e">
+  <title>Nurul Qur'an | Baca Al-Qur'an</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Amiri:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="quran.css">
+</head>
+<body>
+  <div class="quran-container">
+    <div class="welcome-card">
+      <h1>Bacalah, <span>dengan nama Tuhanmu</span></h1>
+      <p>114 Surat lengkap dengan terjemahan Indonesia</p>
+    </div>
+    <div class="info-banner">
+      <i class="fas fa-check-circle"></i> Data surat lengkap 1-114
+    </div>
+    <div class="search-section">
+      <div class="search-container">
+        <i class="fas fa-search"></i>
+        <input type="text" id="searchSurahInput" placeholder="Cari surat..." autocomplete="off">
+        <button id="clearSearchBtn" class="clear-search"><i class="fas fa-times-circle"></i></button>
+      </div>
+    </div>
+    <div id="surahListContainer" class="surah-list"></div>
+  </div>
+
+  <div id="detailModal" class="detail-modal">
+    <div class="detail-header">
+      <button class="detail-back" id="closeDetailBtn"><i class="fas fa-arrow-left"></i></button>
+      <div class="detail-title-center" id="detailSurahTitle">Memuat...</div>
+    </div>
+    <div id="detailBody" class="detail-scroll">
+      <div style="text-align:center;padding:40px;"><i class="fas fa-spinner fa-pulse"></i> Memuat ayat...</div>
+    </div>
+  </div>
+
+  <script src="quran.js"></script>
+</body>
+</html>
